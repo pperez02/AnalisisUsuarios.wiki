@@ -56,7 +56,7 @@ Cada vez que se corrija una, se hará un merge con la rama develop y se comenzar
 ![image](https://github.com/user-attachments/assets/4a1db246-392c-4956-8d8c-750e06de2e3e)
 
 Como se puede comprobar, el test falló pero las incidencias se redujeron en 11. Además, el fallo en el test se debe a regiones de código que el programa reconoce como "Uncovered code". 
-Con el fin de comprobar si las issues seleccionadas ya están resueltas, se puede comprobar yendo al apartado My issues y buscando las marcadas como fixed, a continuación se debe comprobar si esta ha desaparecido en el último análisis:
+Con el fin de comprobar si las issues seleccionadas ya están resueltas, se deberá acceder al apartado My issues y buscar las marcadas como fixed, a continuación se debe revisar si estas han desaparecido en el último análisis:
 
 Issue seleccionada previamente:
 
