@@ -72,5 +72,5 @@ Tras hacer todos estos commits en cada rama, se puede comprobar desde Jira que s
 
 ![image](https://github.com/user-attachments/assets/a8534d6f-6d26-4818-a6c3-fa9a1ee2daa1)
 
-
-
+# 3. Conclusiones
+Este ha sido el proceso llevado a cabo para iniciarse con la herramienta SonarCloud. Se ha podido reducir el número de incidencias encontradas y se ha aprendido a trabajar de manera ordenada realizando vinculaciones con Github y Jira.
